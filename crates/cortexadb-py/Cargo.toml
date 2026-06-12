@@ -9,7 +9,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 cortexadb-core = { path = "../cortexadb-core" }
-pyo3 = { version = "0.24", features = ["extension-module"] }
+pyo3 = { version = "0.29", features = ["extension-module"] }
 
 [package.metadata.maturin]
 name = "cortexadb"
